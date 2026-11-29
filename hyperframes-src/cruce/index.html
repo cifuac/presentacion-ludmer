@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1280, height=720" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #101113;
+        --panel: #1a1214;
+        --ink: #f1ece1;
+        --ink-soft: #9c9589;
+        --vela: #d49a3a;
+        --cienaga: #4ba58e;
+        --ladrillo: #c84b31;
+        --mono: "Space Mono", monospace;
+        --serif: "EB Garamond", serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0; width: 1280px; height: 720px; overflow: hidden;
+        background: var(--ground);
+      }
+      #root { position: relative; width: 1280px; height: 720px; font-family: var(--serif); }
+      .clip { position: absolute; }
+
+      /* Panel AFUERA · LA CIUDAD */
+      #ciudad { left: 56px; top: 90px; width: 440px; height: 540px; }
+      #ciudad .inner {
+        width: 100%; height: 100%;
+        background: var(--panel);
+        border: 1px solid rgba(200, 75, 49, 0.55);
+        border-top: 4px solid var(--ladrillo);
+        border-radius: 10px;
+        padding: 30px 34px;
+        display: flex; flex-direction: column; justify-content: space-between;
+      }
+      #ciudad h2 {
+        font-family: var(--mono); font-size: 26px; letter-spacing: 0.12em;
+        color: var(--ladrillo); text-transform: uppercase; line-height: 1.2;
+      }
+      #ciudad .sub {
+        margin-top: 12px; font-size: 24px; font-style: italic; color: var(--ink-soft);
+      }
+      #ciudad .medios {
+        font-family: var(--mono); font-size: 15px; letter-spacing: 0.14em;
+        color: var(--ink-soft); text-transform: uppercase;
+      }
+
+      /* Línea de frontera: Calle Bonorino */
+      #frontera { left: 560px; top: 70px; width: 60px; height: 580px; }
+      #frontera .inner { position: relative; width: 100%; height: 100%; }
+      #frontera .dash {
+        position: absolute; left: 29px; top: 40px; bottom: 0; width: 0;
+        border-left: 3px dashed var(--vela);
+      }
+      #frontera .nombre {
+        position: absolute; top: 0; left: -70px; width: 200px; text-align: center;
+        white-space: nowrap;
+        font-family: var(--mono); font-size: 17px; letter-spacing: 0.18em;
+        color: var(--vela); text-transform: uppercase;
+      }
+
+      /* Isla urbana */
+      #isla { left: 660px; top: 70px; width: 580px; height: 580px; }
+      #isla svg { display: block; }
+      #isla .etiqueta {
+        position: absolute; left: 0; right: 0; top: 96px; text-align: center;
+        font-family: var(--mono); font-size: 19px; letter-spacing: 0.16em;
+        color: var(--cienaga); text-transform: uppercase;
+      }
+      #isla .oscilacion {
+        position: absolute; left: 0; right: 0; top: 268px; text-align: center;
+        font-family: var(--mono); font-size: 24px; color: var(--ink);
+      }
+      #isla .giro {
+        position: absolute; left: 40px; right: 40px; bottom: 96px; text-align: center;
+        font-size: 24px; font-style: italic; color: var(--vela);
+      }
+
+      /* El punto que cruza: subjetividad central */
+      #punto { left: 250px; top: 330px; width: 44px; height: 44px; z-index: 5; }
+      #punto .dot {
+        width: 44px; height: 44px; border-radius: 50%;
+        background: var(--vela);
+        border: 3px solid var(--ground);
+      }
+      #cruce-label { left: 660px; top: 60px; width: 580px; text-align: center; z-index: 6; }
+      #cruce-label .inner {
+        display: inline-block;
+        font-family: var(--mono); font-size: 16px; letter-spacing: 0.14em;
+        color: var(--ink); text-transform: uppercase;
+        background: rgba(16,17,19,0.85);
+        border: 1px solid rgba(241,236,225,0.3);
+        padding: 8px 16px; border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="6"
+      data-width="1280"
+      data-height="720"
+      data-fps="30"
+    >
+      <div id="ciudad" class="clip" data-start="0" data-duration="6" data-track-index="0" data-track-kind="graphics">
+        <div class="inner">
+          <div>
+            <h2>Afuera · La Ciudad</h2>
+            <p class="sub">División social · Clase · Nación · Miedo y vértigo</p>
+          </div>
+          <p class="medios">TV · Periodismo · Documentalismo · Melodrama</p>
+        </div>
+      </div>
+
+      <div id="frontera" class="clip" data-start="0" data-duration="6" data-track-index="1" data-track-kind="graphics">
+        <div class="inner">
+          <div class="nombre">Calle Bonorino</div>
+          <div class="dash"></div>
+        </div>
+      </div>
+
+      <div id="isla" class="clip" data-start="0" data-duration="6" data-track-index="2" data-track-kind="graphics">
+        <svg width="580" height="580" viewBox="0 0 580 580">
+          <circle id="anillo" cx="290" cy="290" r="252" fill="rgba(31,138,117,0.10)" stroke="#4ba58e" stroke-width="4" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" />
+          <circle id="anillo-int" cx="290" cy="290" r="150" fill="none" stroke="#d49a3a" stroke-width="2.5" stroke-dasharray="9 11" opacity="0.9" />
+        </svg>
+        <div class="etiqueta">Isla urbana · Afuera-Adentro</div>
+        <div class="oscilacion">1.ª ↔ 3.ª persona</div>
+        <div class="giro">La narración gira sobre sí misma hasta borrarse</div>
+      </div>
+
+      <div id="punto" class="clip" data-start="0" data-duration="6" data-track-index="3" data-track-kind="graphics">
+        <div class="dot"></div>
+      </div>
+
+      <div id="cruce-label" class="clip" data-start="0" data-duration="6" data-track-index="4" data-track-kind="graphics">
+        <div class="inner">La subjetividad central cruza el límite</div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      // 1. La ciudad entra
+      tl.fromTo("#ciudad .inner", { x: -50, opacity: 0 }, { x: 0, opacity: 1, duration: 0.7, ease: "power3.out" }, 0.1);
+
+      // 2. La frontera se dibuja
+      tl.fromTo("#frontera .dash", { scaleY: 0, transformOrigin: "top center" }, { scaleY: 1, duration: 0.8, ease: "power2.inOut" }, 0.6);
+      tl.fromTo("#frontera .nombre", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.9);
+
+      // 3. La isla se traza (anillo)
+      tl.to("#anillo", { strokeDashoffset: 0, duration: 1.1, ease: "power2.inOut" }, 1.1);
+      tl.fromTo("#isla .etiqueta", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 1.7);
+      tl.fromTo("#anillo-int", { opacity: 0 }, { opacity: 0.9, duration: 0.5 }, 1.9);
+
+      // 4. La subjetividad cruza la frontera hacia el centro de la isla
+      tl.fromTo("#cruce-label .inner", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 2.15);
+      tl.fromTo("#punto", { x: 0 }, { x: 680, duration: 1.2, ease: "power1.inOut" }, 2.2);
+
+      // 5. Oscilación narrativa 1.ª ↔ 3.ª (el punto se debate dentro)
+      tl.to("#punto", { x: 640, duration: 0.32, ease: "sine.inOut" }, 3.55);
+      tl.to("#punto", { x: 700, duration: 0.32, ease: "sine.inOut" }, 3.9);
+      tl.to("#punto", { x: 652, duration: 0.3, ease: "sine.inOut" }, 4.25);
+      tl.to("#punto", { x: 680, duration: 0.3, ease: "sine.inOut" }, 4.58);
+      tl.fromTo("#isla .oscilacion", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 3.55);
+      tl.to("#cruce-label .inner", { opacity: 0, duration: 0.4 }, 3.4);
+
+      // 6. La narración gira sobre sí misma hasta borrarse
+      tl.fromTo("#isla .giro", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 4.7);
+      tl.to("#anillo", { opacity: 0.3, duration: 0.7, ease: "power2.out" }, 4.9);
+      tl.to("#punto .dot", { scale: 0.72, transformOrigin: "center center", duration: 0.6, ease: "power2.inOut" }, 5.0);
+
+      // Hold final
+      tl.to({}, { duration: 0.4 }, 5.6);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

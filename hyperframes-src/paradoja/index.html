@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1280, height=580" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #101113;
+        --ground-2: #17191d;
+        --ink: #f1ece1;
+        --ink-soft: #9c9589;
+        --vela: #d49a3a;
+        --cienaga: #4ba58e;
+        --ladrillo: #c84b31;
+        --mono: "Space Mono", monospace;
+        --serif: "EB Garamond", serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0; width: 1280px; height: 580px; overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        position: relative; width: 1280px; height: 580px;
+        font-family: var(--serif);
+      }
+      .clip { position: absolute; }
+
+      /* Kicker superior */
+      #kicker { left: 72px; top: 56px; right: 72px; }
+      #kicker .inner {
+        display: flex; align-items: center; gap: 22px;
+        font-family: var(--mono); font-size: 21px; letter-spacing: 0.22em;
+        color: var(--vela); text-transform: uppercase;
+      }
+      #kicker .rule { flex: 1; height: 1px; background: rgba(241,236,225,0.28); }
+
+      /* Las tres borraduras */
+      .linea { left: 72px; height: 96px; display: flex; align-items: baseline; }
+      #lin1 { top: 134px; }
+      #lin2 { top: 240px; margin-left: -18px; }
+      #lin3 { top: 346px; }
+      .linea .inner { display: flex; align-items: baseline; gap: 20px; }
+      .tacha-wrap { position: relative; display: inline-block; }
+      .palabra {
+        font-size: 62px; font-weight: 500; color: var(--ink);
+        letter-spacing: 0.01em;
+      }
+      .sin {
+        font-family: var(--mono); font-size: 18px; font-style: normal;
+        letter-spacing: 0.3em; color: var(--ink-soft); text-transform: uppercase;
+      }
+      .borrada {
+        font-size: 50px; font-style: italic; font-weight: 500;
+        color: var(--ink-soft);
+      }
+      .strike {
+        position: absolute; left: -2%; top: 54%; width: 104%; height: 5px;
+        transform-origin: left center;
+      }
+      #lin1 .strike { background: var(--cienaga); }
+      #lin2 .strike { background: var(--vela); }
+      #lin3 .strike { background: var(--ladrillo); }
+
+      /* Columna de las dos teorías */
+      #teorias { right: 72px; top: 128px; width: 400px; }
+      #teorias .inner { display: flex; flex-direction: column; gap: 30px; }
+      .teoria {
+        background: var(--ground-2);
+        border-top: 3px solid var(--cienaga);
+        padding: 20px 24px 18px;
+      }
+      .teoria.b { border-top-color: var(--vela); }
+      .teoria .t-kick {
+        font-family: var(--mono); font-size: 15px; letter-spacing: 0.18em;
+        text-transform: uppercase; color: var(--ink-soft);
+      }
+      .teoria h3 {
+        font-size: 37px; font-weight: 600; color: var(--ink); margin: 6px 0 8px;
+      }
+      .teoria p {
+        font-size: 21px; font-style: italic; line-height: 1.35; color: var(--ink-soft);
+      }
+      .teoria.b h3 { font-size: 35px; }
+
+      /* Cierre */
+      #cierre { left: 72px; right: 72px; bottom: 44px; }
+      #cierre .inner {
+        display: flex; align-items: center; gap: 20px;
+        font-family: var(--mono); font-size: 18px; letter-spacing: 0.2em;
+        color: var(--ink-soft); text-transform: uppercase;
+      }
+      #cierre .rule { width: 180px; height: 3px; background: var(--ladrillo); }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="7.5"
+      data-width="1280"
+      data-height="580"
+      data-fps="30"
+    >
+      <div id="kicker" class="clip" data-start="0" data-duration="7.5" data-track-index="0" data-track-kind="graphics">
+        <div class="inner">
+          <span>El presente es el tiempo de la imagen y de la inmanencia</span>
+          <span class="rule"></span>
+        </div>
+      </div>
+
+      <div id="lin1" class="clip linea" data-start="0" data-duration="7.5" data-track-index="1" data-track-kind="graphics">
+        <div class="inner">
+          <span class="palabra">LO SOCIAL</span>
+          <span class="sin">sin</span>
+          <span class="tacha-wrap">
+            <span class="borrada">la sociedad</span>
+            <span class="strike"></span>
+          </span>
+        </div>
+      </div>
+
+      <div id="lin2" class="clip linea" data-start="0" data-duration="7.5" data-track-index="2" data-track-kind="graphics">
+        <div class="inner">
+          <span class="palabra">LO HISTÓRICO</span>
+          <span class="sin">sin</span>
+          <span class="tacha-wrap">
+            <span class="borrada">la historia</span>
+            <span class="strike"></span>
+          </span>
+        </div>
+      </div>
+
+      <div id="lin3" class="clip linea" data-start="0" data-duration="7.5" data-track-index="3" data-track-kind="graphics">
+        <div class="inner">
+          <span class="palabra">LO POLÍTICO</span>
+          <span class="sin">sin</span>
+          <span class="tacha-wrap">
+            <span class="borrada">la política</span>
+            <span class="strike"></span>
+          </span>
+        </div>
+      </div>
+
+      <div id="teorias" class="clip" data-start="0" data-duration="7.5" data-track-index="4" data-track-kind="graphics">
+        <div class="inner">
+          <div class="teoria">
+            <div class="t-kick">Borradura universal / animal</div>
+            <h3>Teoría del subsuelo</h3>
+            <p>Petróleo · agua · cualquier bien natural que nos une a todos.</p>
+          </div>
+          <div class="teoria b">
+            <div class="t-kick">Su complemento exacto y simétrico</div>
+            <h3>Teoría de lo espiritual</h3>
+            <p>La mente y las creencias del territorio naturalizado del presente.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="cierre" class="clip" data-start="0" data-duration="7.5" data-track-index="5" data-track-kind="graphics">
+        <div class="inner">
+          <span class="rule"></span>
+          <span>Lo social sin la sociedad · lo histórico sin la historia · lo político sin la política</span>
+        </div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      // Kicker
+      tl.fromTo("#kicker .inner", { y: -18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 0.15);
+
+      // Las tres líneas entran y se tachan
+      const lineas = ["#lin1", "#lin2", "#lin3"];
+      lineas.forEach((sel, i) => {
+        const t0 = 0.8 + i * 1.1;
+        tl.fromTo(`${sel} .inner`, { y: 34, opacity: 0, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.7, ease: "power4.out" }, t0);
+        tl.fromTo(`${sel} .strike`, { scaleX: 0 }, { scaleX: 1, duration: 0.55, ease: "power2.inOut" }, t0 + 0.75);
+        tl.to(`${sel} .borrada`, { color: "#6e6a61", duration: 0.4, ease: "power2.out" }, t0 + 0.9);
+      });
+
+      // Columna de teorías
+      tl.fromTo("#teorias .teoria", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.65, ease: "power3.out", stagger: 0.5 }, 4.35);
+
+      // Cierre
+      tl.fromTo("#cierre .inner", { opacity: 0 }, { opacity: 1, duration: 0.55, ease: "power2.out" }, 5.9);
+      tl.fromTo("#cierre .rule", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power2.inOut" }, 5.9);
+
+      // Estado final estable (hold) para el loop
+      tl.to({}, { duration: 0.6 }, 6.9);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

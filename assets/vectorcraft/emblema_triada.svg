@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="520" viewBox="0 0 520 520">
+  <title>EmblemaTriada</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M30 260 C30 132.975 132.975 30 260 30 C387.025 30 490 132.975 490 260 C490 387.025 387.025 490 260 490 C132.975 490 30 387.025 30 260 Z" fill="none" stroke="#e2a43b" stroke-width="2.2" stroke-miterlimit="10" stroke-dasharray="8 6"/>
+    <circle cx="260" cy="260" r="175" fill="#161922" stroke="#d94e34" stroke-width="2.5" stroke-miterlimit="10" opacity="0.82"/>
+    <circle cx="260" cy="260" r="105" fill="#0f2421" stroke="#2d9d88" stroke-width="3.2" stroke-miterlimit="10" opacity="0.94"/>
+    <line x1="260" y1="16" x2="260" y2="504" fill="none" stroke="#f2ede4" stroke-width="0.9" stroke-miterlimit="10" stroke-dasharray="3 5" opacity="0.35"/>
+    <line x1="16" y1="260" x2="504" y2="260" fill="none" stroke="#f2ede4" stroke-width="0.9" stroke-miterlimit="10" stroke-dasharray="3 5" opacity="0.35"/>
+    <polygon points="293,202.842 326,260 293,317.158 227,317.158 194,260 227,202.842" fill="none" stroke="#e2a43b" stroke-width="1.6" stroke-miterlimit="10"/>
+    <circle cx="260" cy="260" r="12" fill="#d94e34"/>
+    <text transform="matrix(1 0 0 1 189 64)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="14" fill="#e2a43b"><tspan x="0" y="0">EXPOSICIÓN UNIVERSAL</tspan></text>
+    <text transform="matrix(1 0 0 1 229 124)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="14" fill="#d94e34"><tspan x="0" y="0">LA CIUDAD</tspan></text>
+    <text transform="matrix(1 0 0 1 221 334)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="14" fill="#2d9d88"><tspan x="0" y="0">ISLA URBANA</tspan></text>
+    <text transform="matrix(1 0 0 1 191 468)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="12" fill="#f2ede4"><tspan x="0" y="0">ZONA EXTERIOR / INTERIOR</tspan></text>
+  </g>
+</svg>

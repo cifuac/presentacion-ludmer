@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="340" viewBox="0 0 840 340">
+  <title>MapaFronteras</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M26 12 L814 12 C821.732 12 828 18.268 828 26 L828 314 C828 321.732 821.732 328 814 328 L26 328 C18.268 328 12 321.732 12 314 L12 26 C12 18.268 18.268 12 26 12 Z" fill="#13161e" stroke="#2b303c" stroke-width="1.5" stroke-miterlimit="10"/>
+    <path d="M48 44 L384 44 C389.523 44 394 48.477 394 54 L394 286 C394 291.523 389.523 296 384 296 L48 296 C42.477 296 38 291.523 38 286 L38 54 C38 48.477 42.477 44 48 44 Z" fill="#102120" stroke="#2d9d88" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="7 5"/>
+    <circle cx="149.5" cy="183.5" r="57.5" fill="#2d9d88" stroke="#2d9d88" stroke-width="1.8" stroke-miterlimit="10" opacity="0.28"/>
+    <circle cx="225.5" cy="183.5" r="57.5" fill="#e2a43b" stroke="#e2a43b" stroke-width="1.8" stroke-miterlimit="10" opacity="0.28"/>
+    <circle cx="301.5" cy="183.5" r="57.5" fill="#f2ede4" stroke="#f2ede4" stroke-width="1.4" stroke-miterlimit="10" opacity="0.18"/>
+    <text transform="matrix(1 0 0 1 58 80)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="16" fill="#2d9d88"><tspan x="0" y="0">IMAGINACIÓN PÚBLICA</tspan></text>
+    <text transform="matrix(1 0 0 1 58 104)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="12" fill="#f2ede4"><tspan x="0" y="0">CAÍDA DE FRONTERAS · FUSIÓN</tspan></text>
+    <text transform="matrix(1 0 0 1 58 274)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="12" fill="#b8b2a6"><tspan x="0" y="0">Géneros, épocas y estilos en synchro</tspan></text>
+    <path d="M456 44 L792 44 C797.523 44 802 48.477 802 54 L802 286 C802 291.523 797.523 296 792 296 L456 296 C450.477 296 446 291.523 446 286 L446 54 C446 48.477 450.477 44 456 44 Z" fill="#211314" stroke="#d94e34" stroke-width="3" stroke-miterlimit="10"/>
+    <line x1="624" y1="116" x2="624" y2="248" fill="none" stroke="#d94e34" stroke-width="6" stroke-miterlimit="10"/>
+    <line x1="612" y1="116" x2="612" y2="248" fill="none" stroke="#d94e34" stroke-width="1.5" stroke-miterlimit="10" stroke-dasharray="4 4"/>
+    <line x1="636" y1="116" x2="636" y2="248" fill="none" stroke="#d94e34" stroke-width="1.5" stroke-miterlimit="10" stroke-dasharray="4 4"/>
+    <circle cx="526" cy="180" r="16" fill="#f2ede4"/>
+    <circle cx="568" cy="188" r="12" fill="#e2a43b"/>
+    <path d="M680 152 L756 152 C759.314 152 762 154.686 762 158 L762 210 C762 213.314 759.314 216 756 216 L680 216 C676.686 216 674 213.314 674 210 L674 158 C674 154.686 676.686 152 680 152 Z" fill="none" stroke="#e2a43b" stroke-width="2" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 466 80)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="16" fill="#d94e34"><tspan x="0" y="0">CUERPOS DESPLAZADOS</tspan></text>
+    <text transform="matrix(1 0 0 1 466 104)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="12" fill="#f2ede4"><tspan x="0" y="0">REFUERZO DE FRONTERAS · VISAS</tspan></text>
+    <text transform="matrix(1 0 0 1 466 274)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="12" fill="#b8b2a6"><tspan x="0" y="0">Abolición y refuerzo simultáneos</tspan></text>
+    <text transform="matrix(1 0 0 1 705 190)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="14" fill="#e2a43b"><tspan x="0" y="0">VISA</tspan></text>
+  </g>
+</svg>

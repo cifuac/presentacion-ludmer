@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380" height="380" viewBox="0 0 380 380">
+  <title>SelloConfines</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <circle cx="190" cy="190" r="172" fill="none" stroke="#b83b24" stroke-width="4.5" stroke-miterlimit="10"/>
+    <path d="M32 190 C32 102.739 102.739 32 190 32 C277.261 32 348 102.739 348 190 C348 277.261 277.261 348 190 348 C102.739 348 32 277.261 32 190 Z" fill="none" stroke="#b83b24" stroke-width="1.6" stroke-miterlimit="10" stroke-dasharray="5 4"/>
+    <line x1="46" y1="144" x2="334" y2="144" fill="none" stroke="#b83b24" stroke-width="2.2" stroke-miterlimit="10"/>
+    <line x1="46" y1="236" x2="334" y2="236" fill="none" stroke="#b83b24" stroke-width="2.2" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 103 114)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="12.5" fill="#b83b24"><tspan x="0" y="0">PENSAMIENTO DE LOS CONFINES</tspan></text>
+    <text transform="matrix(1 0 0 1 117 182)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="26" fill="#b83b24"><tspan x="0" y="0">ISLA URBANA</tspan></text>
+    <text transform="matrix(1 0 0 1 123 214)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="14" fill="#b83b24"><tspan x="0" y="0">FUERA DE LA HISTORIA</tspan></text>
+    <text transform="matrix(1 0 0 1 132 268)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="13.5" fill="#b83b24"><tspan x="0" y="0">Nº 15 · AGOSTO 2004</tspan></text>
+    <text transform="matrix(1 0 0 1 142 298)" x="0" y="0" xml:space="preserve" font-family="&apos;Source Sans 3&apos;, sans-serif" font-size="12" fill="#b83b24"><tspan x="0" y="0">JOSEFINA LUDMER</tspan></text>
+  </g>
+</svg>
